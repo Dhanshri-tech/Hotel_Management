@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+header {
+    background: #333;
+    color:#F5DEB3;
+    padding: 15px;
+}
+nav a {
+    color: #F5F5DC;
+    margin: 0 15px;
+    text-decoration: none;
+}
+main {
+    padding: 20px;
+}
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+.footer
+{
+    padding-top: 20px;
+    height:120px;
+    position:absolute;
+    bottom: 0px;
+    width:100%;
+    background: #333;
+    background-image: 
+      radial-gradient(rgba(255, 255, 255, 0.171) 2px, transparent 0);
+    background-size: 30px 30px, 100% 100%;
+    background-position: -5px -5px, 0 0;
+}
+.footer1
+{
+    padding-top: 20px;
+    height:120px;
+    position:relative;
+    bottom: 0px;
+    width:100%;
+    background: #333;
+    background-image: 
+      radial-gradient(rgba(255, 255, 255, 0.171) 2px, transparent 0);
+    background-size: 30px 30px, 100% 100%;
+    background-position: -5px -5px, 0 0;
+}
+.contentholder
+{
+    display:flex;
+    justify-content: space-evenly;
+}
+.footercontent
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width:300px;
+    height:80%;
+}
+.heads
+{
+    color: #F5DEB3 ;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 15px;
+}
+.maintext
+{
+    font-size: 12.5px;
+    text-align:justify;
+    color: #F5F5DC;
+}
+.maintext2
+{
+    font-size: 12.5px;
+    text-align:center;
+    color: #F5F5DC;
+}
+.end 
+{
+    width: 100%;
+    text-align: center;
+    color: #F5F5DC;
+    font-weight: bold;
+}
+h6
+{
+    margin-top: 10px;
+}
+a
+{
+    font-weight: bold;
+    color: #F5DEB3;
+}
+i
+{
+    font-size: 100px;
+}
+svg
+{
+    width:25px;
+    height:25px;
+}
+a:hover
+{
+    color:#F5DEB3;
+    text-decoration: none;
+}
+.maintext1
+{
+    margin-top: 20px;
+   text-align: center ;
+   color:#F5DEB3;
+}
+.header-content1 svg
+{
+    width: 50px;
+    height: 50px;
+
+}
+
